@@ -3,19 +3,19 @@
 
 # ✦ NOVACRAFT STUDIO
 
-### DIGITAL CREATIVITY · WEB DEVELOPMENT · CONTENT & DESIGN
+### DIGITAL CREATIVITY · WEB DEVELOPMENT · CONTENT CREATION
 
 **Ideas to Websites. Words to Experiences.**
 
-Building creative digital experiences through modern websites, thoughtful design, blogging and engaging content.
+Building modern websites, creating engaging content, designing digital experiences and exploring innovative ideas.
 
 <br/>
 
 <a href="https://github.com/novacraft-studio01">
-<img src="https://img.shields.io/badge/GitHub-Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://velmorafindsblog.blogspot.com/">
-<img src="https://img.shields.io/badge/Visit_Website-Explore-1F4A2B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+<img src="https://img.shields.io/badge/Visit_Website-1F4A2B?style=for-the-badge&logo=blogger&logoColor=white"/>
 </a>
 
 </div>
@@ -24,50 +24,69 @@ Building creative digital experiences through modern websites, thoughtful design
 
 ## ✦ ABOUT NOVACRAFT STUDIO
 
-Welcome to **NovaCraft Studio** — a creative digital space focused on exploring ideas, building websites, developing online platforms and creating meaningful digital content.
+Welcome to **NovaCraft Studio**, a creative digital space dedicated to website development, modern design, blogging, content writing and digital innovation.
 
-From modern website experiences to informative blog articles, we explore different niches and bring creative concepts to life.
+We explore ideas, develop online platforms and create meaningful digital experiences across different niches.
 
-Our goal is to combine creativity, technology and quality content to build useful and engaging digital experiences.
+Our focus is on combining creativity, technology and quality content to build useful and engaging online experiences.
 
 ---
 
 ## ✦ WHAT WE DO
 
-### 🌐 Web Design & Development
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Modern Website Design
-- Responsive Web Layouts
+### 🌐 Web Development
+
+- Website Design & Development
+- Responsive Website Layouts
 - HTML, CSS & JavaScript
-- WordPress Website Creation
+- WordPress Website Building
 - Website Customization
-- User-Friendly Interfaces
+- Modern UI Design
+
+</td>
+<td width="50%" valign="top">
 
 ### ✍️ Blogging & Content Writing
 
 - Professional Blog Writing
-- SEO-Friendly Article Writing
-- Website Content Creation
-- Informative Guides & Tutorials
-- Product Reviews & Guides
+- SEO-Friendly Articles
+- Website Content Writing
+- Informative Guides
+- Product Descriptions
 - Content Research & Planning
 
-### 🎨 Creative & UI/UX Design
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Website Visual Design
-- Modern UI Layouts
+### 🎨 Creative Design
+
 - Creative Digital Graphics
-- User Experience Design
-- Branding & Visual Creativity
+- Modern Visual Design
+- UI/UX Design Concepts
+- Website Graphics
+- User-Friendly Interfaces
 
-### 🚀 Digital Projects & Publishing
+</td>
+<td width="50%" valign="top">
+
+### 🚀 Digital Publishing
 
 - Niche-Based Websites
-- Content-Based Platforms
 - Online Publishing
-- Lifestyle & Informational Blogs
-- Creative Website Experiments
-- Exploring New Digital Ideas
+- Lifestyle Blogging
+- Product Guides
+- Content-Based Platforms
+- Digital Projects
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -77,35 +96,64 @@ Our goal is to combine creativity, technology and quality content to build usefu
 
 ### Web Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"/>
-</p>
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=html" width="56" height="56" alt="HTML5"/>
+<br/>HTML5
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=css" width="56" height="56" alt="CSS3"/>
+<br/>CSS3
+</td>
+<td align="center" width="90">
+<img src="https://img.shields.io/badge/JS-F7DF1E?style=for-the-badge" width="56" height="56" alt="JavaScript"/>
+<br/>JavaScript
+</td>
+</tr>
+</table>
 
 ### Platforms & Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=wordpress" width="48" height="48" alt="WordPress"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"/>
-</p>
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=wordpress" width="56" height="56" alt="WordPress"/>
+<br/>WordPress
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=github" width="56" height="56" alt="GitHub"/>
+<br/>GitHub
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=vscode" width="56" height="56" alt="VS Code"/>
+<br/>VS Code
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=git" width="56" height="56" alt="Git"/>
+<br/>Git
+</td>
+</tr>
+</table>
 
 ### Creative & Content Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=ps" width="48" height="48" alt="Photoshop"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=ai" width="48" height="48" alt="Illustrator"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=canva" width="48" height="48" alt="Canva"/>
-</p>
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=ps" width="56" height="56" alt="Photoshop"/>
+<br/>Photoshop
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=ai" width="56" height="56" alt="Illustrator"/>
+<br/>Illustrator
+</td>
+<td align="center" width="90">
+<img src="https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge" width="56" height="56" alt="Canva"/>
+<br/>Canva
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -113,90 +161,100 @@ Our goal is to combine creativity, technology and quality content to build usefu
 
 ## ✦ FEATURED PROJECTS
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 01. Velmora Finds
 
-A lifestyle and product discovery blog featuring beauty inspiration, home ideas, kitchen finds, product recommendations and informative guides.
+A lifestyle and product discovery blog featuring beauty inspiration, home ideas, kitchen finds, product recommendations and informative articles.
 
-**Categories:**
+**Focus Areas**
 
-- Beauty & Personal Care
-- Home & Living
-- Kitchen Finds
+- Lifestyle Blogging
+- Beauty & Home Content
 - Product Guides
-- Lifestyle Inspiration
-
-<div align="center">
+- SEO Content
 
 <a href="https://velmorafindsblog.blogspot.com/">
-<img src="https://img.shields.io/badge/EXPLORE_VELMORA_FINDS-1F4A2B?style=for-the-badge&logo=blogger&logoColor=white" alt="Explore Velmora Finds"/>
+<img src="https://img.shields.io/badge/EXPLORE_WEBSITE-1F4A2B?style=for-the-badge&logo=blogger&logoColor=white"/>
 </a>
 
-</div>
+</td>
+<td width="50%" valign="top">
 
 ### 02. Upcoming Digital Projects
 
-Exploring new website concepts, content platforms, creative ideas and digital experiences across different niches.
+Exploring creative website concepts, modern digital platforms and content-based projects.
 
-**Focus:** Web Development · Design · Blogging · Digital Publishing
+**Focus Areas**
+
+- Website Development
+- Creative Design
+- Digital Publishing
+- Online Experiences
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## ✦ BLOGGING & CONTENT CREATION
 
-Creating informative and engaging content for different online platforms and audiences.
+We explore different content categories and develop informative, engaging and reader-friendly articles.
 
-| Content Area | Focus |
-|:--|:--|
-| Lifestyle | Informative lifestyle articles |
-| Beauty | Beauty and personal care content |
-| Home & Living | Home inspiration and ideas |
-| Product Guides | Helpful product research and guides |
-| SEO Content | Search-friendly article structure |
-| Website Content | Engaging website copywriting |
-
----
-
-## ✦ CURRENT FOCUS
-
-- Building modern and responsive websites.
-- Exploring WordPress website development.
-- Improving SEO and content writing skills.
-- Creating informative blog articles.
-- Exploring different website niches.
-- Developing creative digital projects.
-- Improving website design and user experience.
+| Category | Content Focus |
+|---|---|
+| Lifestyle | Ideas, inspiration and everyday living |
+| Beauty | Beauty trends and personal care |
+| Home & Living | Home inspiration and organization |
+| Kitchen | Kitchen products and useful guides |
+| Product Guides | Research-based product recommendations |
+| Digital Content | Blogging and online publishing |
 
 ---
 
-## ✦ CREATIVE & TECHNICAL INTERESTS
-
-- Modern Web Experiences
-- Responsive Website Design
-- WordPress Development
-- Blogging & Content Writing
-- Search Engine Optimization
-- UI/UX Design
-- Digital Publishing
-- Creative Online Projects
-
----
-
-## ✦ OUR APPROACH
+## ✦ OUR CREATIVE APPROACH
 
 <div align="center">
 
-### CREATIVITY · QUALITY · CONSISTENCY · INNOVATION
-
-We believe every great digital project begins with an idea.
-
-Through creativity, continuous learning and thoughtful execution, we explore new possibilities and build meaningful online experiences.
-
-<br/>
-
-### THANK YOU FOR VISITING NOVACRAFT STUDIO ✦
-
-**Building Ideas. Creating Experiences. Exploring Possibilities.**
+<table>
+<tr>
+<td align="center">✦<br/><b>Creativity</b></td>
+<td align="center">✦<br/><b>Quality</b></td>
+<td align="center">✦<br/><b>Innovation</b></td>
+<td align="center">✦<br/><b>Consistency</b></td>
+</tr>
+</table>
 
 </div>
 
 ---
+
+## ✦ CURRENTLY EXPLORING
+
+- Developing modern and responsive websites.
+- Creating WordPress-based platforms.
+- Improving SEO and content writing.
+- Exploring new web technologies.
+- Publishing informative blog content.
+- Building creative digital projects.
+
+---
+
+<div align="center">
+
+## ✦ THANK YOU FOR VISITING
+
+### NOVACRAFT STUDIO
+
+**Building Ideas. Creating Experiences. Exploring Possibilities.**
+
+<br/>
+
+<a href="https://github.com/novacraft-studio01">
+<img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
