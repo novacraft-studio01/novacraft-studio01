@@ -3,92 +3,157 @@
 
 # ✦ NOVACRAFT STUDIO
 
-### Creative Ideas | Modern Websites | Digital Experiences
+### DIGITAL CREATIVITY · WEB DEVELOPMENT · CONTENT & DESIGN
 
-Building creative digital experiences through ideas, design and technology.
+**Ideas to Websites. Words to Experiences.**
 
-<br>
+Exploring the digital world through modern websites, creative design, blogging and meaningful content.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-111111?style=for-the-badge)](https://velmorafindsblog.blogspot.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-24292e?style=for-the-badge&logo=github)](https://github.com/novacraft-studio01)
+<br/>
 
-</div>
-
----
-
-## ✦ About NovaCraft
-
-Welcome to **NovaCraft Studio**, a creative space dedicated to building, exploring and developing digital projects across different niches.
-
-We believe every great digital experience begins with a creative idea.
-
-## ✦ What We Explore
-
-| Area | Focus |
-|---|---|
-| 🌐 Web Design | Modern and responsive layouts |
-| 💻 Web Development | Building functional websites |
-| 🎨 UI/UX Design | Clean and user-friendly experiences |
-| 📝 Content Websites | Blogs and niche-based platforms |
-| 🚀 Digital Projects | Creative online experiments |
-
-## ✦ Featured Projects
-
-### 01. Velmora Finds
-Lifestyle, beauty, home inspiration and curated product discoveries.
-
-[Visit Website →](https://velmorafindsblog.blogspot.com/)
-
-### 02. More Projects Coming Soon
-Exploring new concepts, website ideas and digital experiences.
-
----
-
-## ✦ Current Focus
-
-- Exploring new website concepts.
-- Creating modern website layouts.
-- Improving design and development skills.
-- Building projects across different niches.
-
-## ✦ Let's Connect
-
-<div align="center">
-
-**Thanks for visiting NovaCraft Studio!**
-
-*Ideas into Experiences. Creativity into Reality.*
+<a href="https://github.com/novacraft-studio01">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://velmorafindsblog.blogspot.com/">
+<img src="https://img.shields.io/badge/Visit_Website-1F4A2B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## ✦ Technology Stack & Tools
+## ✦ ABOUT THE STUDIO
+
+Welcome to **NovaCraft Studio** — a creative digital space focused on building websites, developing online projects, crafting engaging content and exploring innovative ideas.
+
+From modern website experiences to informative blog articles, every project is an opportunity to create something meaningful.
+
+---
+
+## ✦ WHAT WE DO
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌐 Web Development
+- Website Creation
+- Responsive Web Design
+- HTML, CSS & JavaScript
+- WordPress Websites
+- Website Customization
+
+</td>
+<td width="50%">
+
+### ✍️ Blogging & Writing
+- Blog Post Writing
+- SEO-Friendly Content
+- Website Content Creation
+- Article Research
+- Informative Guides
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🎨 Creative Design
+- Modern UI Layouts
+- Website Visual Design
+- Creative Digital Graphics
+- User-Friendly Interfaces
+
+</td>
+<td width="50%">
+
+### 🚀 Digital Projects
+- Niche-Based Websites
+- Content Platforms
+- Online Publishing
+- Creative Experiments
+- Digital Ideas
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ TECHNOLOGY & TOOLS
 
 <div align="center">
 
 ### Web Technologies
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 
-### Platforms & Tools
+### Platforms & Development Tools
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+<img src="https://skillicons.dev/icons?i=wordpress,github,vscode,git" />
+
+### Creative & Content Tools
+
+<img src="https://skillicons.dev/icons?i=ps,ai,canva" />
 
 </div>
 
 ---
 
-## ✦ Creative & Technical Interests
+## ✦ FEATURED PROJECTS
 
-- Responsive Website Design
-- Modern UI Layouts
-- WordPress Website Building
-- Creative Digital Projects
-- Website Customization
+### 01 — Velmora Finds
+
+A lifestyle and product discovery blog featuring beauty, home inspiration, kitchen finds and helpful product guides.
+
+**Focus:** Blogging · Content Creation · Lifestyle · Product Guides
+
+[Explore Velmora Finds →](https://velmorafindsblog.blogspot.com/)
 
 ---
+
+### 02 — Upcoming Digital Projects
+
+Exploring new website concepts, creative platforms, content-based websites and modern digital experiences.
+
+**Focus:** Web Development · Design · Digital Publishing
+
+---
+
+## ✦ BLOGGING & CONTENT CREATION
+
+Creating useful, engaging and informative content across different topics.
+
+- Lifestyle & Home Content
+- Beauty & Personal Care Articles
+- Product Guides & Recommendations
+- Informative Blog Posts
+- SEO-Focused Writing
+
+---
+
+## ✦ CURRENTLY EXPLORING
+
+- Building modern and responsive websites.
+- Developing WordPress-based platforms.
+- Improving content writing and SEO skills.
+- Exploring creative web technologies.
+- Creating projects across different niches.
+
+---
+
+## ✦ OUR APPROACH
+
+<div align="center">
+
+**CREATIVITY · QUALITY · CONSISTENCY · INNOVATION**
+
+Every project starts with an idea and grows through creativity, learning and thoughtful execution.
+
+<br/>
+
+### THANK YOU FOR VISITING NOVACRAFT STUDIO ✦
+
+*Building Ideas. Creating Experiences. Exploring Possibilities.*
+
+</div>
