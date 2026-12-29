@@ -31,7 +31,7 @@ From modern website experiences to informative blog articles, every project is a
 
 ## ✦ WHAT WE DO
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -93,7 +93,8 @@ From modern website experiences to informative blog articles, every project is a
 
 **Creative & Content Tools**
 
-<img src="https://skillicons.dev/icons?i=ps,ai,canva" />
+<img src="https://skillicons.dev/icons?i=ps,ai" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" height="48" />
 
 </div>
 
@@ -101,30 +102,21 @@ From modern website experiences to informative blog articles, every project is a
 
 ## ✦ FEATURED PROJECTS
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 01 — Velmora Finds
-
 A lifestyle and product discovery blog featuring beauty, home inspiration, kitchen finds and helpful product guides.
 
-**Focus:** Blogging · Content Creation · Lifestyle · Product Guides
+**Focus:** `Blogging` · `Content Creation` · `Lifestyle` · `Product Guides`
 
-[Explore Velmora Finds →](https://velmorafindsblog.blogspot.com/)
+<a href="https://velmorafindsblog.blogspot.com/">
+<img src="https://img.shields.io/badge/Explore_Velmora_Finds-1F4A2B?style=for-the-badge&logo=blogger&logoColor=white"/>
+</a>
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### 02 — Upcoming Digital Projects
-
 Exploring new website concepts, creative platforms, content-based websites and modern digital experiences.
 
-**Focus:** Web Development · Design · Digital Publishing
-
-</td>
-</tr>
-</table>
+**Focus:** `Web Development` · `Design` · `Digital Publishing`
 
 ---
 
