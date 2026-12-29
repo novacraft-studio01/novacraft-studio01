@@ -60,3 +60,35 @@ Exploring new concepts, website ideas and digital experiences.
 *Ideas into Experiences. Creativity into Reality.*
 
 </div>
+
+---
+
+## ✦ Technology Stack & Tools
+
+<div align="center">
+
+### Web Technologies
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Platforms & Tools
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+</div>
+
+---
+
+## ✦ Creative & Technical Interests
+
+- Responsive Website Design
+- Modern UI Layouts
+- WordPress Website Building
+- Creative Digital Projects
+- Website Customization
+
+---
