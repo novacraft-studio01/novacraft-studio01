@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # ✦ NOVACRAFT STUDIO
@@ -34,7 +33,7 @@ From modern website experiences to informative blog articles, every project is a
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🌐 Web Development
 - Website Creation
@@ -44,7 +43,7 @@ From modern website experiences to informative blog articles, every project is a
 - Website Customization
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### ✍️ Blogging & Writing
 - Blog Post Writing
@@ -56,7 +55,7 @@ From modern website experiences to informative blog articles, every project is a
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🎨 Creative Design
 - Modern UI Layouts
@@ -65,7 +64,7 @@ From modern website experiences to informative blog articles, every project is a
 - User-Friendly Interfaces
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🚀 Digital Projects
 - Niche-Based Websites
@@ -84,15 +83,15 @@ From modern website experiences to informative blog articles, every project is a
 
 <div align="center">
 
-### Web Technologies
+**Web Technologies**
 
 <img src="https://skillicons.dev/icons?i=html,css,js" />
 
-### Platforms & Development Tools
+**Platforms & Development Tools**
 
 <img src="https://skillicons.dev/icons?i=wordpress,github,vscode,git" />
 
-### Creative & Content Tools
+**Creative & Content Tools**
 
 <img src="https://skillicons.dev/icons?i=ps,ai,canva" />
 
@@ -102,6 +101,10 @@ From modern website experiences to informative blog articles, every project is a
 
 ## ✦ FEATURED PROJECTS
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 01 — Velmora Finds
 
 A lifestyle and product discovery blog featuring beauty, home inspiration, kitchen finds and helpful product guides.
@@ -110,13 +113,18 @@ A lifestyle and product discovery blog featuring beauty, home inspiration, kitch
 
 [Explore Velmora Finds →](https://velmorafindsblog.blogspot.com/)
 
----
+</td>
+<td width="50%" valign="top">
 
 ### 02 — Upcoming Digital Projects
 
 Exploring new website concepts, creative platforms, content-based websites and modern digital experiences.
 
 **Focus:** Web Development · Design · Digital Publishing
+
+</td>
+</tr>
+</table>
 
 ---
 
