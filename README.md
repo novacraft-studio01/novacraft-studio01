@@ -31,9 +31,11 @@ From modern website experiences to informative blog articles, every project is a
 
 ## ✦ WHAT WE DO
 
-<table width="100%">
+<div align="center">
+
+<table width="100%" style="width:100%; border-collapse:collapse; border:none;">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="width:50%; padding:16px; border:1px solid #30363d; border-radius:10px;">
 
 ### 🌐 Web Development
 - Website Creation
@@ -43,7 +45,7 @@ From modern website experiences to informative blog articles, every project is a
 - Website Customization
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="width:50%; padding:16px; border:1px solid #30363d; border-radius:10px;">
 
 ### ✍️ Blogging & Writing
 - Blog Post Writing
@@ -55,7 +57,7 @@ From modern website experiences to informative blog articles, every project is a
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="width:50%; padding:16px; border:1px solid #30363d; border-radius:10px;">
 
 ### 🎨 Creative Design
 - Modern UI Layouts
@@ -64,7 +66,7 @@ From modern website experiences to informative blog articles, every project is a
 - User-Friendly Interfaces
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="width:50%; padding:16px; border:1px solid #30363d; border-radius:10px;">
 
 ### 🚀 Digital Projects
 - Niche-Based Websites
@@ -77,6 +79,8 @@ From modern website experiences to informative blog articles, every project is a
 </tr>
 </table>
 
+</div>
+
 ---
 
 ## ✦ TECHNOLOGY & TOOLS
@@ -85,22 +89,40 @@ From modern website experiences to informative blog articles, every project is a
 
 **Web Technologies**
 
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<p style="display:flex; justify-content:center; align-items:center; gap:14px; flex-wrap:wrap;">
+<img src="https://skillicons.dev/icons?i=html" height="52" width="52" />
+<img src="https://skillicons.dev/icons?i=css" height="52" width="52" />
+<img src="https://skillicons.dev/icons?i=js" height="52" width="52" />
+</p>
 
 **Platforms & Development Tools**
 
-<img src="https://skillicons.dev/icons?i=wordpress,github,vscode,git" />
+<p style="display:flex; justify-content:center; align-items:center; gap:14px; flex-wrap:wrap;">
+<img src="https://skillicons.dev/icons?i=wordpress" height="52" width="52" />
+<img src="https://skillicons.dev/icons?i=github" height="52" width="52" />
+<img src="https://skillicons.dev/icons?i=vscode" height="52" width="52" />
+<img src="https://skillicons.dev/icons?i=git" height="52" width="52" />
+</p>
 
 **Creative & Content Tools**
 
-<img src="https://skillicons.dev/icons?i=ps,ai" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" height="48" />
+<p style="display:flex; justify-content:center; align-items:center; gap:14px; flex-wrap:wrap;">
+<img src="https://skillicons.dev/icons?i=ps" height="52" width="52" />
+<img src="https://skillicons.dev/icons?i=ai" height="52" width="52" />
+<a href="https://www.canva.com/">
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" height="52" />
+</a>
+</p>
 
 </div>
 
 ---
 
 ## ✦ FEATURED PROJECTS
+
+<table width="100%" style="width:100%; border-collapse:collapse; border:none;">
+<tr>
+<td width="50%" valign="top" style="width:50%; padding:16px; border:1px solid #30363d; border-radius:10px;">
 
 ### 01 — Velmora Finds
 A lifestyle and product discovery blog featuring beauty, home inspiration, kitchen finds and helpful product guides.
@@ -111,12 +133,17 @@ A lifestyle and product discovery blog featuring beauty, home inspiration, kitch
 <img src="https://img.shields.io/badge/Explore_Velmora_Finds-1F4A2B?style=for-the-badge&logo=blogger&logoColor=white"/>
 </a>
 
----
+</td>
+<td width="50%" valign="top" style="width:50%; padding:16px; border:1px solid #30363d; border-radius:10px;">
 
 ### 02 — Upcoming Digital Projects
 Exploring new website concepts, creative platforms, content-based websites and modern digital experiences.
 
 **Focus:** `Web Development` · `Design` · `Digital Publishing`
+
+</td>
+</tr>
+</table>
 
 ---
 
