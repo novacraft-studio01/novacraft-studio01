@@ -104,7 +104,7 @@ Our goal is to combine creativity, technology and quality content to build usefu
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=ai" width="48" height="48" alt="Illustrator"/>
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/canva/00C4CC" width="48" height="48" alt="Canva"/>
+<img src="https://skillicons.dev/icons?i=canva" width="48" height="48" alt="Canva"/>
 </p>
 
 </div>
@@ -118,6 +118,7 @@ Our goal is to combine creativity, technology and quality content to build usefu
 A lifestyle and product discovery blog featuring beauty inspiration, home ideas, kitchen finds, product recommendations and informative guides.
 
 **Categories:**
+
 - Beauty & Personal Care
 - Home & Living
 - Kitchen Finds
@@ -136,7 +137,7 @@ A lifestyle and product discovery blog featuring beauty inspiration, home ideas,
 
 Exploring new website concepts, content platforms, creative ideas and digital experiences across different niches.
 
-**Focus:** Web Development · Blogging · Design · Digital Publishing
+**Focus:** Web Development · Design · Blogging · Digital Publishing
 
 ---
 
